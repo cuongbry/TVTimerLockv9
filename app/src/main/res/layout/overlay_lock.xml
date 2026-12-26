@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F50B25">
+
+    <!-- Màn hình thông báo đỏ giống ảnh mẫu -->
+    <LinearLayout
+        android:id="@+id/layoutNotice"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="40dp">
+
+        <TextView
+            android:id="@+id/tvLockEmoji"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="😴"
+            android:textSize="88sp"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/tvLockTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Đã xem quá thời gian quy định"
+            android:textColor="#FFFFFF"
+            android:textSize="44sp"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/tvLockMessage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hôm nay đã xem 30 phút, tối đa 30 phút. Nghỉ mắt thôi nào!"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textAlignment="center"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:id="@+id/tvCountdown"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tự tắt sau 60 giây"
+            android:textColor="#E6FFFFFF"
+            android:textSize="18sp"
+            android:layout_marginBottom="28dp" />
+
+        <Button
+            android:id="@+id/btnShowPin"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:background="@drawable/glass_btn_numpad"
+            android:text="Nhập mã PIN mở khóa"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:focusable="true" />
+
+    </LinearLayout>
+
+    <!-- Bàn phím nhập mã PIN kiểu Liquid Glass (ẩn mặc định, bấm nút để mở) -->
+    <LinearLayout
+        android:id="@+id/layoutPinPad"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#CC060B1E"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/glass_card"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="28dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NHẬP MÃ PIN MỞ KHÓA"
+                android:textColor="#FFFFFF"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="16dp" />
+
+            <TextView
+                android:id="@+id/tvPinDisplay"
+                android:layout_width="240dp"
+                android:layout_height="56dp"
+                android:background="@drawable/glass_input"
+                android:gravity="center"
+                android:text=""
+                android:hint="• • • •"
+                android:textColorHint="#88FFFFFF"
+                android:textColor="#00F5D4"
+                android:textSize="30sp"
+                android:letterSpacing="0.4"
+                android:layout_marginBottom="20dp" />
+
+            <GridLayout
+                android:id="@+id/numPad"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:columnCount="3"
+                android:rowCount="4">
+
+                <Button android:id="@+id/btn1" android:text="1" android:textColor="#FFFFFF" android:background="@drawable/glass_btn_numpad" android:layout_width="86dp" android:layout_height="56dp" android:textSize="22sp" android:layout_margin="5dp"/>
+                <Button android:id="@+id/btn2" android:text="2" android:textColor="#FFFFFF" android:background="@drawable/glass_btn_numpad" android:layout_width="86dp" android:layout_height="56dp" android:textSize="22sp" android:layout_margin="5dp"/>
+                <Button android:id="@+id/btn3" android:text="3" android:textColor="#FFFFFF" android:background="@drawable/glass_btn_numpad" android:layout_width="86dp" android:layout_height="56dp" android:textSize="22sp" android:layout_margin="5dp"/>
+                <Button android:id="@+id/btn4" android:text="4" android:textColor="#FFFFFF" android:background="@drawable/glass_btn_numpad" android:layout_width="86dp" android:layout_height="56dp" android:textSize="22sp" android:layout_margin="5dp"/>
+                <Button android:id="@+id/btn5" android:text="5" android:textColor="#FFFFFF" android:background="@drawable/glass_btn_numpad" android:layout_width="86dp" android:layout_height="56dp" android:textSize="22sp" android:layout_margin="5dp"/>
+                <Button android:id="@+id/btn6" android:text="6" android:textColor="#FFFFFF" android:background="@drawable/glass_btn_numpad" android:layout_width="86dp" android:layout_height="56dp" android:textSize="22sp" android:layout_margin="5dp"/>
+                <Button android:id="@+id/btn7" android:text="7" android:textColor="#FFFFFF" android:background="@drawable/glass_btn_numpad" android:layout_width="86dp" android:layout_height="56dp" android:textSize="22sp" android:layout_margin="5dp"/>
+                <Button android:id="@+id/btn8" android:text="8" android:textColor="#FFFFFF" android:background="@drawable/glass_btn_numpad" android:layout_width="86dp" android:layout_height="56dp" android:textSize="22sp" android:layout_margin="5dp"/>
+                <Button android:id="@+id/btn9" android:text="9" android:textColor="#FFFFFF" android:background="@drawable/glass_btn_numpad" android:layout_width="86dp" android:layout_height="56dp" android:textSize="22sp" android:layout_margin="5dp"/>
+                <Button android:id="@+id/btnClear" android:text="XÓA" android:textColor="#FFFFFF" android:background="@drawable/glass_btn_numpad" android:layout_width="86dp" android:layout_height="56dp" android:textSize="15sp" android:layout_margin="5dp"/>
+                <Button android:id="@+id/btn0" android:text="0" android:textColor="#FFFFFF" android:background="@drawable/glass_btn_numpad" android:layout_width="86dp" android:layout_height="56dp" android:textSize="22sp" android:layout_margin="5dp"/>
+                <Button android:id="@+id/btnOk" android:text="OK" android:textColor="#FFFFFF" android:background="@drawable/glass_btn_primary" android:layout_width="86dp" android:layout_height="56dp" android:textSize="17sp" android:textStyle="bold" android:layout_margin="5dp"/>
+
+            </GridLayout>
+
+            <TextView
+                android:id="@+id/tvError"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textColor="#FF8A80"
+                android:textSize="15sp"
+                android:layout_marginTop="12dp" />
+
+            <Button
+                android:id="@+id/btnHidePin"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginTop="8dp"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:background="@drawable/glass_btn_secondary"
+                android:text="Quay lại"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</FrameLayout>

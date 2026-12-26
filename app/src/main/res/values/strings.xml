@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TVTimerLock - NMC</string>
+    <string name="accessibility_service_desc">Cho phép TVTimerLock - NMC tự động tắt/khóa màn hình TV sau khi hết thời gian đếm ngược 1 phút.</string>
+</resources>
